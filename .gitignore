@@ -1,0 +1,6 @@
+*.log
+*.zip
+*.pcap
+*.tmp
+*.db
+__pycache__/
